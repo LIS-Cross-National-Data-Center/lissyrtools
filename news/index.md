@@ -1,5 +1,16 @@
 # Changelog
 
+## lissyrtools 0.2.9 (2026-12-11)
+
+## lissyrtools 0.2.8 (2026-11-27)
+
+### Minor changes
+
+- Relaxed the rule of valid input names in argument `var_name` in the
+  [`run_weighted_count()`](https://lis-cross-national-data-center.github.io/lissyrtools/reference/run_weighted_count.md)
+  function. Now all names are accepted, with warnings being issued if it
+  is not a LIS/LWS/LCS named variable.
+
 ## lissyrtools 0.2.7 (2026-10-13)
 
 ### Minor changes

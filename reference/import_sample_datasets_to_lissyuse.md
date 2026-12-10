@@ -6,7 +6,12 @@ environment.
 ## Usage
 
 ``` r
-import_sample_datasets_to_lissyuse(data = NULL, database = "lis")
+import_sample_datasets_to_lissyuse(
+  data = NULL,
+  database = "lis",
+  from = NULL,
+  to = NULL
+)
 ```
 
 ## Arguments
