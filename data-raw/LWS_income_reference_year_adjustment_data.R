@@ -148,7 +148,12 @@ data_inc_ref_year <- tibble::tribble(
   "us22",                  2021L,
   "ee13",                  2012L,
   "ee17",                  2016L,
-  "ee21",                  2020L
+  "ee21",                  2020L, 
+  "be23",                  2022L,
+  "be21",                  2020L,
+  "be17",                  2016L,
+  "be14",                  2013L,
+  "be10",                  2009L  
 )
                
 
