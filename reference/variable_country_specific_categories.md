@@ -150,6 +150,7 @@ purrr::map(lissyrtools::get_countries_lws(), ~variable_country_specific_categori
 #> Warning: The argument 'lws' is deprecated and no longer used. Please use 'database' instead, which accepts "lis" (default), "lws", or "lcs".
 #> Warning: The argument 'lws' is deprecated and no longer used. Please use 'database' instead, which accepts "lis" (default), "lws", or "lcs".
 #> Warning: The argument 'lws' is deprecated and no longer used. Please use 'database' instead, which accepts "lis" (default), "lws", or "lcs".
+#> Warning: The argument 'lws' is deprecated and no longer used. Please use 'database' instead, which accepts "lis" (default), "lws", or "lcs".
 #> Warning: The selected variable: bus1_c, does not have values other than zeros or missings for the selectd years.
 #> Warning: The argument 'lws' is deprecated and no longer used. Please use 'database' instead, which accepts "lis" (default), "lws", or "lcs".
 #> Warning: The argument 'lws' is deprecated and no longer used. Please use 'database' instead, which accepts "lis" (default), "lws", or "lcs".
@@ -190,6 +191,12 @@ purrr::map(lissyrtools::get_countries_lws(), ~variable_country_specific_categori
 #> $Austria$`LWS database. Number of distinct categories in variable: bus1_c.`
 #> at21 at17 at14 at11 
 #>    5    5    6    5 
+#> 
+#> 
+#> $Belgium
+#> $Belgium$`LWS database. Number of distinct categories in variable: bus1_c.`
+#> be23 be21 be17 be14 be10 
+#>    8    7    7    8    7 
 #> 
 #> 
 #> $Canada

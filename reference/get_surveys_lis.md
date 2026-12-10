@@ -117,7 +117,11 @@ get_surveys_lis(iso2 = c("uy", "pe"))
 #> "National Household Survey (ENAHO)" "National Household Survey (ENAHO)" 
 #>                                2018                                2019 
 #> "National Household Survey (ENAHO)" "National Household Survey (ENAHO)" 
-#>                                2021 
-#> "National Household Survey (ENAHO)" 
+#>                                2020                                2021 
+#> "National Household Survey (ENAHO)" "National Household Survey (ENAHO)" 
+#>                                2022                                2023 
+#> "National Household Survey (ENAHO)" "National Household Survey (ENAHO)" 
+#>                                2024                                2025 
+#> "National Household Survey (ENAHO)" "National Household Survey (ENAHO)" 
 #> 
 ```

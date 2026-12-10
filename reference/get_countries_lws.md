@@ -16,16 +16,16 @@ A data frame.
 
 ``` r
 get_countries_lws()
-#>      Australia        Austria         Canada          Chile        Czechia 
-#>           "au"           "at"           "ca"           "cl"           "cz" 
-#>        Denmark        Estonia        Finland         France        Germany 
-#>           "dk"           "ee"           "fi"           "fr"           "de" 
-#>         Greece          India        Ireland          Italy          Japan 
-#>           "gr"           "in"           "ie"           "it"           "jp" 
-#>     Luxembourg         Mexico         Norway       Slovakia       Slovenia 
-#>           "lu"           "mx"           "no"           "sk"           "si" 
-#>   South Africa    South Korea          Spain         Sweden United Kingdom 
-#>           "za"           "kr"           "es"           "se"           "uk" 
-#>  United States 
-#>           "us" 
+#>      Australia        Austria        Belgium         Canada          Chile 
+#>           "au"           "at"           "be"           "ca"           "cl" 
+#>        Czechia        Denmark        Estonia        Finland         France 
+#>           "cz"           "dk"           "ee"           "fi"           "fr" 
+#>        Germany         Greece          India        Ireland          Italy 
+#>           "de"           "gr"           "in"           "ie"           "it" 
+#>          Japan     Luxembourg         Mexico         Norway       Slovakia 
+#>           "jp"           "lu"           "mx"           "no"           "sk" 
+#>       Slovenia   South Africa    South Korea          Spain         Sweden 
+#>           "si"           "za"           "kr"           "es"           "se" 
+#> United Kingdom  United States 
+#>           "uk"           "us" 
 ```
