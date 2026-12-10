@@ -4,7 +4,12 @@
 \alias{import_sample_datasets_to_lissyuse}
 \title{Import Sample Datasets to lissyuse}
 \usage{
-import_sample_datasets_to_lissyuse(data = NULL, database = "lis")
+import_sample_datasets_to_lissyuse(
+  data = NULL,
+  database = "lis",
+  from = NULL,
+  to = NULL
+)
 }
 \arguments{
 \item{data}{Optional. A named list of datasets to import. If \code{NULL}, all the default set is used.}
